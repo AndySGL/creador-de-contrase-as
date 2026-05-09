@@ -1,0 +1,12 @@
+import random
+
+digitos = "+-/*!&$#?=@abcdefghijklnopqrstuvwxyzABCDEFGHIJKLMNOPQRSTUVWXYZ1234567890"
+longitud = int(input("introduce la longitud de su codigo"))
+
+password = ""
+
+for i in range(longitud):
+    caracter = random.choice(digitos)
+    password = password + caracter
+
+print(password)
